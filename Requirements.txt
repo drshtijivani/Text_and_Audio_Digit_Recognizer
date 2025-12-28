@@ -1,0 +1,8 @@
+streamlit
+streamlit-drawable-canvas
+tensorflow
+numpy
+opencv-python
+Pillow
+SpeechRecognition
+pyaudio
